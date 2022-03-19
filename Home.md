@@ -1,9 +1,9 @@
 # TABLE OF CONTENT
-[Practise markdown for assignment](Practise-markdown-for-assignment)
+[Practise markdown for assignment](#Practise-markdown-for-assignment)
 
-[HOW TO ADD LINK](HOW-TO-ADD-LINK)
+[HOW TO ADD LINK](#HOW-TO-ADD-LINK)
 
-[CONTACT US AT](CONTACT-US-AT)
+[CONTACT US AT](#CONTACT-US-AT)
 
 # Practise markdown for assignment.
 
