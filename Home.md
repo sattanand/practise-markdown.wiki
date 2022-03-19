@@ -3,3 +3,11 @@
 |S.NO|NAME|BATCH|TIME|CLASSES|
 |---|---|---|---|---|
 ![BOAT AND WATER](https://github.com/sattanand/practise-markdown/blob/main/Canva%20-%20Aerial%20Photography%20of%20Boat%20on%20Body%20of%20Water.jpg)
+
+![COW PAINTING](https://github.com/sattanand/practise-markdown/blob/main/1620473902413_PIC0501_1515__19520.1620820509.jpg)
+
+## HOW TO ADD LINK
+[COMMUNICATION SKILLS](https://blog.smarp.com/top-5-communication-skills-and-how-to-improve-them)
+
+## CONTACT US AT
+[FOR MORE INFORMATION MAIL AT US](EMAIL SATAKSHI.ANAND@GAMIL.COM)
