@@ -10,4 +10,11 @@
 [COMMUNICATION SKILLS](https://blog.smarp.com/top-5-communication-skills-and-how-to-improve-them)
 
 ## CONTACT US AT
-[FOR MORE INFORMATION MAIL AT US](EMAIL SATAKSHI.ANAND@GAMIL.COM)
+[FOR MORE INFORMATION MAIL AT US](EMAIL SATAKSHI.ANAND@GAMIL.COM) 
+
+
+
+ 
+## ADD ANOTHER IMAGE FOR PRACTISE
+
+![COW PAINTING](https://github.com/sattanand/practise-markdown/blob/main/18cdc10c3c5b9ce87efdec6035b6b023.jpg)
